@@ -32,10 +32,10 @@ for (const [subpath, target] of Object.entries(pkg.exports ?? {})) {
   const files = target.includes('*') ? [target.replace('*', 'en')] : [target]
   for (const file of files) check(existsSync(resolve(root, file)), `package.json: export ${subpath} -> ${file} is missing`)
 }
-for (const required of ['index.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'README.md', 'LICENSE', 'CHANGELOG.md', 'SECURITY.md', 'scripts', 'assets/icon-180.png']) {
+for (const required of ['index.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'README.md', 'LICENSE', 'CHANGELOG.md', 'SECURITY.md', 'INSTALL.md', 'scripts', 'assets/icon-180.png']) {
   check((pkg.files ?? []).includes(required), `package.json: files must include ${required}`)
 }
-for (const required of ['index.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'README.md', 'LICENSE', 'CHANGELOG.md', 'SECURITY.md']) {
+for (const required of ['index.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'README.md', 'LICENSE', 'CHANGELOG.md', 'SECURITY.md', 'INSTALL.md']) {
   check(existsSync(resolve(root, required)), `missing repository file: ${required}`)
 }
 
