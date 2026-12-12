@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace status",
+    "description": "Shows a live status badge on each Workspace folder row in the sidebar: a running spinner with the number of running sessions, an amber dot when a session waits for your answer or approval, and a green dot for finished-but-unread sessions. Folded Workspace groups keep the badge, so you can see at a glance which folders are busy; folders with no running session stay quiet. The badge follows the sidebar row while scrolling and slides left of the row's hover buttons instead of disappearing."
+  }
+}

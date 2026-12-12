@@ -1,0 +1,65 @@
+{
+  "name": "@local/dsh-workspace-status",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Adds a live session-activity badge to sidebar Workspace folder rows, so folded Workspace groups still show which folders are running, waiting, or finished.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "scripts",
+    "assets/icon-180.png"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "bundle",
+    "sidebar",
+    "workspace",
+    "session-status"
+  ],
+  "license": "MIT",
+  "author": "Kelsonz",
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node scripts/check.mjs"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kelsonz/dsh-workspace-status.git"
+  },
+  "homepage": "https://github.com/Kelsonz/dsh-workspace-status#readme",
+  "bugs": {
+    "url": "https://github.com/Kelsonz/dsh-workspace-status/issues"
+  }
+}

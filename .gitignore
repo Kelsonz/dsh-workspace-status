@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# Local installs and logs
+node_modules/
+*.log

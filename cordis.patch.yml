@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-status
+      name: '@local/dsh-workspace-status'
